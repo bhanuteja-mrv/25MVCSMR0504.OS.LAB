@@ -1,5 +1,0 @@
-Welcome to Operating Systems Lab
-Learning Linux File Permissions
-File Ownership and Process Management
-Shell Scripting Practical
-New Line
