@@ -1,6 +1,0 @@
-Hello Linux
-Welcome to Ubuntu
-Operating Systems Lab
-Linux Commands
-Learning Ubuntu
-Python Practical
