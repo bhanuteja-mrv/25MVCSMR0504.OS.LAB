@@ -1,3 +1,0 @@
-Welcome to Operating Systems Lab
-Learning File System Calls
-Python Practical Session 3
